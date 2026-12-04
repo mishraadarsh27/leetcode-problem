@@ -60,6 +60,7 @@
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/mishraadarsh27/leetcode-problem/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/mishraadarsh27/leetcode-problem/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/mishraadarsh27/leetcode-problem/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/mishraadarsh27/leetcode-problem/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/mishraadarsh27/leetcode-problem/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Sorting
 |  |
@@ -345,6 +346,7 @@
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/mishraadarsh27/leetcode-problem/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/mishraadarsh27/leetcode-problem/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/mishraadarsh27/leetcode-problem/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/mishraadarsh27/leetcode-problem/tree/master/3884-first-matching-character-from-both-ends) |
 ## Graph Theory
 |  |
 | ------- |
