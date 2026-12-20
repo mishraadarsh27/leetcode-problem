@@ -215,6 +215,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/mishraadarsh27/leetcode-problem/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/mishraadarsh27/leetcode-problem/tree/master/2029-stone-game-ix) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/mishraadarsh27/leetcode-problem/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/mishraadarsh27/leetcode-problem/tree/master/2104-sum-of-subarray-ranges) |
 | [2126-destroying-asteroids](https://github.com/mishraadarsh27/leetcode-problem/tree/master/2126-destroying-asteroids) |
 | [2248-intersection-of-multiple-arrays](https://github.com/mishraadarsh27/leetcode-problem/tree/master/2248-intersection-of-multiple-arrays) |
 | [2256-minimum-average-difference](https://github.com/mishraadarsh27/leetcode-problem/tree/master/2256-minimum-average-difference) |
@@ -650,6 +651,7 @@
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/mishraadarsh27/leetcode-problem/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/mishraadarsh27/leetcode-problem/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/mishraadarsh27/leetcode-problem/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/mishraadarsh27/leetcode-problem/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/mishraadarsh27/leetcode-problem/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Counting Sort
 |  |
@@ -856,6 +858,7 @@
 |  |
 | ------- |
 | [0853-car-fleet](https://github.com/mishraadarsh27/leetcode-problem/tree/master/0853-car-fleet) |
+| [2104-sum-of-subarray-ranges](https://github.com/mishraadarsh27/leetcode-problem/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/mishraadarsh27/leetcode-problem/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Queue
 |  |
